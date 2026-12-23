@@ -88,6 +88,7 @@ function SearchField(props: { query: string; onChange: (value: string) => void }
         testID="apps-search"
         accessibilityLabel="Search applications"
         placeholder="Search applications…"
+        autoCorrect={false}
         value={props.query}
         onChange={({ value }) => props.onChange(value)}
         class="h-[30px] min-w-0 flex-1 border-0 bg-transparent p-0 text-xs text-field-text placeholder:text-field-placeholder"

@@ -32,10 +32,10 @@ jobs:
             ~/.cargo/git
             ext/sysmon-native/target
           key: checks-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('ext/**/Cargo.lock') }}
-      - name: Build NSH nightly and select it for subsequent steps
-        run: |
-          scripts/setup-nightly.sh
-          echo "$PWD/.nsh/bin" >> "$GITHUB_PATH"
+      - name: Set up NSH
+        uses: native-shell/setup-nsh@v1
+        with:
+          version: v0.11.0
       - name: Native module lint
         run: |
           cargo clippy --manifest-path ext/sysmon-native/Cargo.toml --all-targets --locked -- --deny warnings

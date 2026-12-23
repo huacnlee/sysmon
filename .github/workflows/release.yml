@@ -42,10 +42,10 @@ jobs:
           key: release-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('ext/**/Cargo.lock') }}
           restore-keys: |
             release-${{ runner.os }}-${{ runner.arch }}-
-      - name: Build NSH nightly and select it for subsequent steps
-        run: |
-          scripts/setup-nightly.sh
-          echo "$PWD/.nsh/bin" >> "$GITHUB_PATH"
+      - name: Set up NSH
+        uses: native-shell/setup-nsh@v1
+        with:
+          version: v0.11.0
       - name: Installer regression tests
         run: python -B -m unittest discover -s tests -p 'test_*.py' -v
       - name: Build native package
