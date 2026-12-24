@@ -18,8 +18,8 @@ target runs the desktop app on the current host.
 
 ## Toolchains
 
-- Rust stable with the intended platform target installed, and the NSH nightly
-  CLI (`scripts/setup-nightly.sh`).
+- Rust stable with the intended platform target installed, and the
+  [NSH](https://nsh.dev) 0.11 CLI.
 - macOS: Xcode command line tools.
 - Linux: GTK 4.14 or newer development libraries and clang (Ubuntu 24.04:
   `sudo apt-get install libgtk-4-dev clang`).
