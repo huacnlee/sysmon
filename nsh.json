@@ -1,7 +1,7 @@
 {
   "name": "sysmon",
   "id": "dev.sysmon.app",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "build": 9,
   "appearance": "dark",
   "theme": "theme.json",
