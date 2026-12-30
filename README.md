@@ -24,7 +24,7 @@ Run the same command to upgrade. To pin a release, download the script and run `
 
 Release archives must exist for your OS and CPU architecture. The release workflow builds native packages on `macos-15` and `ubuntu-24.04`; manual workflow runs produce downloadable CI artifacts without publishing a release. Existing source-only releases cannot be installed with this command until binary assets and checksums have been attached.
 
-To build an archive locally (Python 3.11+, Rust, the NSH 0.11 CLI and the platform SDK required):
+To build an archive locally (Python 3.11+, Rust, the NSH 0.12 CLI and the platform SDK required):
 
 ```sh
 python3 -m unittest discover -s tests -p 'test_*.py' -v
@@ -35,7 +35,7 @@ Archives appear in `.nsh/dist`. Pushing a matching version tag builds both platf
 
 ## Development
 
-Install Rust stable and the [NSH](https://nsh.dev) 0.11 CLI, plus the platform SDKs described in [PLATFORMS.md](PLATFORMS.md).
+Install Rust stable and the [NSH](https://nsh.dev) 0.12 CLI, plus the platform SDKs described in [PLATFORMS.md](PLATFORMS.md).
 
 ```sh
 nsh run                            # native desktop
