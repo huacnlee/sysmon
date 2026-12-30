@@ -45,7 +45,7 @@ jobs:
       - name: Set up NSH
         uses: native-shell/setup-nsh@v1
         with:
-          version: v0.11.0
+          version: v0.12.0
       - name: Installer regression tests
         run: python -B -m unittest discover -s tests -p 'test_*.py' -v
       - name: Build native package

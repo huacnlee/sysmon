@@ -35,7 +35,7 @@ jobs:
       - name: Set up NSH
         uses: native-shell/setup-nsh@v1
         with:
-          version: v0.11.0
+          version: v0.12.0
       - name: Native module lint
         run: |
           cargo clippy --manifest-path ext/sysmon-native/Cargo.toml --all-targets --locked -- --deny warnings
